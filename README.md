@@ -2,6 +2,8 @@
 
 A small quota-aware [Agent Skill](https://agentskills.io/) for choosing where to work across AI tools, using [CodexBar](https://github.com/steipete/CodexBar) as the quota data source. It combines task suitability, model and tool availability, remaining allowances, reset times, and user preferences. It recommends a surface; it does not dispatch tasks or switch models automatically.
 
+Early MVP, validated on macOS with CodexBar 0.87.1.
+
 ## Why
 
 The best AI tool for a task is not necessarily the one with the largest remaining percentage. Different tools have different capabilities and limits; some quotas overlap. This skill makes the trade-off explicit while preserving user choice.
